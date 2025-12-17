@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cisco</title>
+</head>
+<body>
+    <h2>Troubleshooting related to Cisco</h2>
+    <h4>Case I: Posture assessment</h4>
+    <pre>
+change the servers of cisco to 10.236.4.64  and 10.236.5.64 respectively
+it will throw the error, ignore those errors
+after that restart the system
+it should be working now.
+    </pre>  <br><br>
+    <h4>Case II: If servers are not visible in cisco:</h4>
+    <pre>
+Refer: <a href="https://fiservservicepoint.fiservapps.com/kb?sys_kb_id=fa4bcab91b719554fcc86245624bcb1e&id=kb_article_view&sysparm_rank=1&sysparm_tsqueryId=e36b6e211ba33910a1bba79b234bcba2">Click here</a>
+    </pre>
+    <h4>Not able to connect to Cisco</h4>
+<pre>
+Troubleshooting:
+<b>Step1:</b>Do network repair (Right click on any connect and select network repair) and restart the pc.
+After restarting the pc try to connect VPN. It will connect. If the issue still persists, then go with trouble shooting step 2.
+
+<b>Step-2:</b>Update cisco anyconnect secure mobility driver (For this trouble shooting user’s pc needs to connect with Fiserv network)
+
+Restart pc. After that connect to VPN.
+2. Cisco any connect stuck at hostscan idle state or hostscan is waiting for next scan error.
+
+Search for certmgr.msc->Personal->Certificate->select all DO_NOT_TRUST_fiddler root->Delete.After deleting all donot trust certificate, try to connect VPN. It will connect.
+</pre>        
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pingID</title>
+</head>
+<body>
+    <h4>Registration for pingID</h4>
+    <pre>
+take remote
+navigate to <b>https://desktop.pingone.com/FiservINTPROD/Selection?cmd=devicesRequest</b>
+login with email or 1dc
+register the device with
+</pre>
+
+<h4>If getting Error while authenticating</h4>
+<pre>
+Remove the device paired with pingID for that particular ID on which the user is getting the error.
+Re-register the device
+It should work now.    
+</pre>
+
+<h4>If User forgets the PIN that he setup for pingID Desktop</h4>
+<pre>
+Navigate to Users>Folder with either your 1DC ID or SAM account name (first initial, last name)> AppData > Local
+and delete <b>pingidentityprefs.fileprefs</b>
+
+<b>NOTE: </b>If the AppData folder is not visible, go to the View tab, then check the Hidden Items checkbox.
+Before re-registring PingID Desktop Application, unpaired the old device in PingID
+       
+</pre>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <h2>Troubleshooting for Calculator</h2>
+    <pre>
+Open registry in admin. Mode
+Go to following path: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\WindowsNT\CurrentVersion\ProfileList
+Under profile list navigate to correct SID
+Copy SID, then navigate to below path.
+Delete the regkey: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Appx\AppxAllUserStore\[UserSid]
+Right click AppxAllusersStore and select New 'KEY' and copy in your SID.  (it will rebuild) after Reboot.   
+C:\Windows\System32\calc.exe
+Copy calc.exe
+Issue should be fixed    
+    </pre>
+    
+</body>
+</html>

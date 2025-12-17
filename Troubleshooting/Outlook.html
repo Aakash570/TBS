@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outlook</title>
+</head>
+<body>
+    <h4>Folder Not Updating</h4>
+    <pre>
+take remote
+Authenticate on Zscaler
+And connect to VPN, in case the user is worknig from home
+Make sure the connection status is <b>Connected to Microsoft Exchange</b>
+
+if all the above conditions are fullfilled and still the folder is not updating,
+create a new profile
+it should work now.
+    </pre>
+
+    <h4>Outlook Smartcrypt error</h4>
+    <pre>
+Take remote and login in PK protect
+it should work now
+    </pre>
+
+    <h4>Outlook external sender/reciever error</h4>
+    <pre>
+Take remote
+open Outlook
+then go to options
+then go to addins
+and disable <b>external recipient popup </b>addin
+close the outlook for the changes to show effect    
+    </pre>
+
+    <h4>Outlook Not responding</h4>
+    <pre>
+took remote
+opened outlook in safe mode
+[ctrl +R then type <b>outlook.exe /safe</b>]
+disabled all addin
+        
+opened outlook in normal mode
+checked the add ins
+still having the issue
+        
+navigated to outlook>file>office account> checked for the updated
+outlook is up to date
+Version:
+        
+closed the outlook and relaunched it
+still having the issue
+        
+go to 
+c:\users\id\appdata\local\microsoft\outlook
+named the outlook folder as "outlook.old"
+        
+created a new profile for the user
+opened the outlook
+still having the same issue
+        
+navigated to control pannel > programmes and features
+performed quick repair of the Microsoft suite
+        
+relaunched the outlook
+it should work fine now   
+    </pre>
+
+    <h4>For MSO.dll Error: </h4>get the file from your seniors then follow the below steps
+    <p>Case I: </p><pre>
+share the MSO files to user
+pasted the files at C:\Windows\System32
+
+Asked the user to restart the system
+After restart issue resolved
+    </pre>
+
+<p>Case II: </p><pre>
+send the three MSO file on user's system on the below mentioned path
+C:\Windows\System32
+    
+All three transfer failed
+asked the user to restart the system
+    
+after restart user was asked to open outlook in safe mode
+clicked on yes
+    
+It should be working now.
+    </pre>
+
+</body>
+</html>
